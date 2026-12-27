@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "797059597898",
+    "project_id": "remotesms-6eb16",
+    "storage_bucket": "remotesms-6eb16.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:797059597898:android:79e2c6828c2164f05908b3",
+        "android_client_info": {
+          "package_name": "com.remotesms.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSdF2MTZTkNV253kAGMddaYv-Fr-3hanQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
